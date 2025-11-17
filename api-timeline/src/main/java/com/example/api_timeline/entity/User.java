@@ -23,7 +23,7 @@ public class User {
     private String nom;
 
     @ManyToMany(mappedBy = "users")
-    @JsonIgnoreProperties("classes")
+    @JsonIgnoreProperties("users")
     private Set<Post> posts;
 
 
